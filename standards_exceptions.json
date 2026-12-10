@@ -1,0 +1,578 @@
+[
+  {
+    "rule": "Q1",
+    "file": "src/universal/com_math.cpp",
+    "pattern": "#pragma optimize(",
+    "reason": "Published Quake III Arena donor text, 32-bit configuration only: the optimize off / on pragma pair around the naked x86 BoxOnPlaneSide, inside #ifndef _WIN64. The AMD64 build has no optimizer pragma."
+  },
+  {
+    "rule": "Q1",
+    "file": "common/cmdlib.h",
+    "pattern": "#pragma intrinsic(",
+    "reason": "Published Quake III Arena donor text: Q3 common/cmdlib.h:49 #pragma intrinsic( memset, memcpy )."
+  },
+  {
+    "rule": "Q1",
+    "file": "cod2rad/threads.h",
+    "pattern": "volatile LONG",
+    "reason": "Real thread-shared spinlock table and quantum counter passed directly to Win32 InterlockedCompareExchange / InterlockedIncrement (LONG volatile *)."
+  },
+  {
+    "rule": "Q1",
+    "file": "cod2rad/threads.cpp",
+    "pattern": "volatile LONG *lock",
+    "reason": "Real pointer into threadGlob.locks passed directly to Win32 InterlockedCompareExchange(LONG volatile *, LONG, LONG)."
+  },
+  {
+    "rule": "Q1",
+    "file": "src/script/scr_stringlist.cpp",
+    "pattern": "volatile long data;",
+    "reason": "Original IW3 engine struct field confirmed by original debug info: struct RefString { volatile long data; } in CoD4 X360 debug472 CoD3MP.pdb and BO1 CoDMPServer.pdb (atomic refcount/flags word)."
+  },
+  {
+    "rule": "Q1",
+    "file": "src/universal/com_files.cpp",
+    "pattern": "volatile long hasOpenFile;",
+    "reason": "Original IW3 engine struct field confirmed by original debug info: struct iwd_t { volatile long hasOpenFile; } in BO1 CoDMPServer.pdb (thread-shared archive open lock flag)."
+  },
+  {
+    "rule": "Q1",
+    "file": "src/xanim/dobj.h",
+    "pattern": "volatile unsigned int locked;",
+    "reason": "Original IW3 engine struct field confirmed by original debug info: struct DObj_s { volatile long locked; } in CoD4 X360 debug472 CoD3MP.pdb (thread-shared DObj lock word)."
+  },
+  {
+    "rule": "Q1",
+    "file": "src/xanim/xanim_public.h",
+    "pattern": "volatile long ",
+    "reason": "Original IW3 engine struct fields confirmed by original debug info: struct XAnimTree_s { volatile long calcRefCount; volatile long modifyRefCount; } in CoD4 X360 debug472 CoD3MP.pdb."
+  },
+  {
+    "rule": "Q2",
+    "file": "common/q_round.h",
+    "pattern": "__asm",
+    "reason": "Measured VC8 x86 necessity from CoD/UO lineage: FloorToInt / FastRound / CeilToInt emit hand x87 biased fld/fsub|fadd/fistp sequences rounding under the active FPU control word; VC8 without /QIfist converts float->int only via __ftol2_sse. Not compiled in the AMD64 build (the _WIN64 branch is used there); kept for the 32-bit configuration of the same source."
+  },
+  {
+    "rule": "Q2",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "__asm",
+    "reason": "Original IW3 Win32 x86 DoStackTrace frame-pointer walk (__asm mov frame, ebp / ebp chain walk); no portable C expression reads the x86 EBP register directly. Not compiled in the AMD64 build (the _WIN64 branch is used there); kept for the 32-bit configuration of the same source."
+  },
+  {
+    "rule": "Q2",
+    "file": "src/universal/com_math.cpp",
+    "pattern": "__asm",
+    "reason": "Original IW3/Q3 x86 inline assembly: FastSinCosDouble (single x87 fsincos instruction) and published Quake III Arena naked BoxOnPlaneSide (Q3 code/game/q_math.c). Not compiled in the AMD64 build (the _WIN64 branch is used there); kept for the 32-bit configuration of the same source."
+  },
+  {
+    "rule": "Q2",
+    "file": "src/universal/com_math.h",
+    "pattern": "__asm",
+    "reason": "Original IW3 x86 inline assembly helpers: ftol (x87 biased fld/fadd/fistp) and CountLeadingZeros (x86 bsr + cmovz + xor 31; VC8 _BitScanReverse emits a branch rather than cmovz). Not compiled in the AMD64 build (the _WIN64 branch is used there); kept for the 32-bit configuration of the same source."
+  },
+  {
+    "rule": "Q2",
+    "file": "src/universal/com_math_trig.h",
+    "pattern": "__asm",
+    "reason": "Original IW3 x86 inline assembly helper FastSinCos (single x87 fsincos instruction storing both float results). Not compiled in the AMD64 build (the _WIN64 branch is used there); kept for the 32-bit configuration of the same source."
+  },
+  {
+    "rule": "Q2",
+    "file": "src/universal/com_shared.cpp",
+    "pattern": "__asm",
+    "reason": "Published Quake III Arena / IW3 x86 inline assembly: _copyDWord, Com_Memset, Com_Prefetch, and Com_Memcpy (Q3/RTCW code/qcommon/common.c). Not compiled in the AMD64 build (the _WIN64 branch is used there); kept for the 32-bit configuration of the same source."
+  },
+  {
+    "rule": "Q5",
+    "file": "common/threads.c",
+    "pattern": "USED",
+    "reason": "Published Quake III Arena per-platform marker pattern kept in unlinked donor files common/threads.c and common/mutex.c (#define USED inside each platform #ifdef block)."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/aabbtree.cpp",
+    "pattern": "minLimits[0x1000]",
+    "reason": "AABB split-plane local scratch array size (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/aabbtree.cpp",
+    "pattern": "maxLimits[0x1000]",
+    "reason": "AABB split-plane local scratch array size (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/aabbtree.cpp",
+    "pattern": "pointLimits[0x1000]",
+    "reason": "AABB split-plane local scratch array size (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/aabbtree.cpp",
+    "pattern": "indices[0x1000]",
+    "reason": "AABB split-plane local scratch array size (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/materials.cpp",
+    "pattern": "s_materials[4096]",
+    "reason": "Raw material table capacity (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/materials.cpp",
+    "pattern": "s_techSet[4096]",
+    "reason": "Raw technique-set table capacity (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/materials.cpp",
+    "pattern": "refStateBits[1] & 0x30",
+    "reason": "D3D render-state bitmask in refStateBits[1] (alpha-blend bits); unrelated to MATERIAL_TOOLFLAG_ALPHA_TEST_GT_0 (which applies to toolFlags)."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/materials.cpp",
+    "pattern": "info.toolFlags & 0x2000",
+    "reason": "Material toolFlags bit 0x2000; unrelated to CONTENTS_CLIPSHOT / SURF_NOSTEPS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2map/qbsp.h",
+    "pattern": "outbase[32]",
+    "reason": "Donor-verbatim Q3 q3map/qbsp.h:219 output base-name buffer; unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/cmdline.h",
+    "pattern": "baseGame[64]",
+    "reason": "Game directory name buffer in tool command-line options; unrelated to MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/compile.cpp",
+    "pattern": "TraceHitResult results[512]",
+    "reason": "Maximum radiosity hemisphere trace directions (512); unrelated to LIGHTMAP_SIZE / MAX_EXPANDED_AXIS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/compile.cpp",
+    "pattern": "int sampleCounts[512]",
+    "reason": "Maximum radiosity hemisphere trace directions (512); unrelated to LIGHTMAP_SIZE / MAX_EXPANDED_AXIS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/geometry.cpp",
+    "pattern": "supersampleAlphaOffset[31][2]",
+    "reason": "Alpha supersample kernel offset count (31); unrelated to MAX_LIGHTMAPS / MAX_MAP_LIGHTMAPS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/geometry.cpp",
+    "pattern": "if (count <= 128)",
+    "reason": "AABB leaf split triangle threshold (128); unrelated to MAX_PORTALS_ON_LEAF."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/lightgrid.cpp",
+    "pattern": "while (columns > 255)",
+    "reason": "Unsigned 8-bit RLE run-length bound (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/lightgrid.cpp",
+    "pattern": "if ( height > 255 )",
+    "reason": "Unsigned 8-bit lightgrid height encoding bound (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/lighting.cpp",
+    "pattern": "triangleIndex << 32",
+    "reason": "32-bit shift packing two 32-bit indices into a 64-bit key; unrelated to CONTENTS_WATER / SURF_NOMARKS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/mapio.cpp",
+    "pattern": "char shadowName[128]",
+    "reason": "Shadow material name local buffer (128); unrelated to MAX_PORTALS_ON_LEAF."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/maskedmaterial.cpp",
+    "pattern": "maskedMaterials[4096]",
+    "reason": "MaskedMaterial pool capacity (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/md4.cpp",
+    "pattern": "unsigned char buffer[64]",
+    "reason": "RFC 1320 MD4 64-byte input block buffer; unrelated to MAX_QPATH."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/md4.cpp",
+    "pattern": "unsigned char block[64]",
+    "reason": "RFC 1320 MD4 64-byte transform block parameter; unrelated to MAX_QPATH."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/md4.cpp",
+    "pattern": "PADDING[64]",
+    "reason": "RFC 1320 MD4 64-byte padding table; unrelated to MAX_QPATH."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/modelcollision.cpp",
+    "pattern": "char lods[32]",
+    "reason": "Per-submodel LOD array for DObjGetSurfaces (32 submodels); unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/trace.h",
+    "pattern": "TraceHit hits[31]",
+    "reason": "Maximum recorded alpha-test hits per ray trace (31); unrelated to MAX_LIGHTMAPS / MAX_MAP_LIGHTMAPS."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "dbrushedges[2097152]",
+    "reason": "BSP brush-edge lump byte capacity (2 MiB); unrelated to MAX_MAP_PATHBYTES / MAX_MAP_VISIBILITY."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "collisionTriEdgeIsWalkable[49152]",
+    "reason": "Collision triangle walkable-edge bitfield size (49152 bytes = 131072*3/8 bits); unrelated to MAX_MAP_OCCLUDER_INDEXES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "diskVertLayerData[2097152]",
+    "reason": "BSP vertex layer data lump capacity (2 MiB); unrelated to MAX_MAP_PATHBYTES / MAX_MAP_VISIBILITY."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "primaryLights[255]",
+    "reason": "BSP primary-light lump capacity (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "lightGridRowData[262144]",
+    "reason": "BSP light-grid row data lump byte capacity (256 KiB); unrelated to MAX_MAP_COLLISIONAABBS / MAX_MAP_DRAW_SURFS / MAX_MAP_LEAFBRUSHES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "lightRegions[255]",
+    "reason": "BSP light-region lump capacity (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "oldLights[255]",
+    "reason": "Legacy BSP v16 primary-light conversion buffer (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "while (s >= e && *s <= 32)",
+    "reason": "Donor-verbatim Q3 common/bspfile.c:366 StripTrailing ASCII whitespace bound (32); unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.cpp",
+    "pattern": "line[2048]",
+    "reason": "Text line buffer in entity parsing (2048); unrelated to MAX_MAP_BSP_PORTALS / MAX_MAP_CULLGROUPS / MAX_RAD_POINT_LIGHTS."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.h",
+    "pattern": "char name[64];",
+    "reason": "Fixed 64-byte on-disk DiskReflectionProbe name field."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.h",
+    "pattern": "dbrushedges[2097152]",
+    "reason": "BSP brush-edge lump byte capacity (2 MiB); unrelated to MAX_MAP_PATHBYTES / MAX_MAP_VISIBILITY."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.h",
+    "pattern": "collisionTriEdgeIsWalkable[49152]",
+    "reason": "Collision triangle walkable-edge bitfield size (49152 bytes); unrelated to MAX_MAP_OCCLUDER_INDEXES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.h",
+    "pattern": "diskVertLayerData[2097152]",
+    "reason": "BSP vertex layer data lump capacity (2 MiB); unrelated to MAX_MAP_PATHBYTES / MAX_MAP_VISIBILITY."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.h",
+    "pattern": "primaryLights[255]",
+    "reason": "BSP primary-light lump capacity (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.h",
+    "pattern": "lightGridRowData[262144]",
+    "reason": "BSP light-grid row data lump capacity (256 KiB); unrelated to MAX_MAP_COLLISIONAABBS / MAX_MAP_DRAW_SURFS / MAX_MAP_LEAFBRUSHES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/bspfile.h",
+    "pattern": "lightRegions[255]",
+    "reason": "BSP light-region lump capacity (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/lightgrid_types.h",
+    "pattern": "char defName[64];",
+    "reason": "Fixed 64-byte on-disk DiskPrimaryLight light-definition name field."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/polylib.cpp",
+    "pattern": "float proj[64][2]",
+    "reason": "2D convex-hull vertex projection buffer (64 vertices); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/polylib.cpp",
+    "pattern": "pointOrder[64]",
+    "reason": "2D convex-hull vertex index buffer (64 vertices); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/polylib.cpp",
+    "pattern": "hullOrder[64]",
+    "reason": "2D convex-hull output index buffer (64 vertices); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/polylib.cpp",
+    "pattern": "vec3_t xyz[64]",
+    "reason": "3D convex-hull vertex buffer (64 vertices); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/polylib.cpp",
+    "pattern": "culled[16384]",
+    "reason": "Winding visibility cull table (16384); unrelated to MAX_MAP_PORTAL_VERTS."
+  },
+  {
+    "rule": "Q15",
+    "file": "common/threads.c",
+    "pattern": "numthreads > 32",
+    "reason": "Donor-verbatim Q3 common/threads.c:120 thread-count clamp; unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "libs/cmdlib/cmdlib.cpp",
+    "pattern": "temp[128];",
+    "reason": "Donor-verbatim Q3 common/cmdlib.c:811 DefaultPath buffer; unrelated to MAX_PORTALS_ON_LEAF."
+  },
+  {
+    "rule": "Q15",
+    "file": "libs/cmdlib/cmdlib.cpp",
+    "pattern": "char text[4096];",
+    "reason": "Donor-verbatim Q3 common/cmdlib.c:180 formatted output buffer; unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/physics/ode/src/mass.cpp",
+    "pattern": "for ( x = 0; x < 32; ++x )",
+    "reason": "32-step voxel integration loop in ODE mass calculation; unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/physics/ode/src/mass.cpp",
+    "pattern": "for ( y = 0; y < 32; ++y )",
+    "reason": "32-step voxel integration loop in ODE mass calculation; unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/physics/ode/src/mass.cpp",
+    "pattern": "for ( z = 0; z < 32; ++z )",
+    "reason": "32-step voxel integration loop in ODE mass calculation; unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/qcommon/qfiles.h",
+    "pattern": "lightBits[64]",
+    "reason": "Fixed 64-byte (512-bit) primary-light bitmask in on-disk BSP struct; unrelated to MAX_QPATH."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "char moduleName[64];",
+    "reason": "AddressInfo_s diagnostic symbol module name buffer (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "char bestFunction[64];",
+    "reason": "AddressInfo_s diagnostic function name buffer (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "char bestFunctionFilename[64];",
+    "reason": "AddressInfo_s diagnostic source filename buffer (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "char bestLineFilename[64];",
+    "reason": "AddressInfo_s diagnostic source line filename buffer (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "g_assertAddress[32]",
+    "reason": "Maximum recorded stack-trace frames in assertive.cpp (32); unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "assertMessage[4096]",
+    "reason": "Formatted assertion dialog message buffer (4096); unrelated to MAX_MAP_CULLGROUP_INDEXES / MAX_MAP_OCCLUDERS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "char searchPath[2048];",
+    "reason": "Symbol search path buffer for dbghelp (2048); unrelated to MAX_MAP_BSP_PORTALS / MAX_MAP_CULLGROUPS / MAX_RAD_POINT_LIGHTS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/assertive.cpp",
+    "pattern": "char moduleName[2048];",
+    "reason": "Module path buffer for GetModuleFileName (2048); unrelated to MAX_MAP_BSP_PORTALS / MAX_MAP_CULLGROUPS / MAX_RAD_POINT_LIGHTS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/com_convexhull.cpp",
+    "pattern": "hullOrder[64]",
+    "reason": "2D convex-hull vertex index buffer (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/com_convexhull.cpp",
+    "pattern": "pointOrder[64]",
+    "reason": "2D convex-hull vertex index buffer (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/com_math.cpp",
+    "pattern": "(*seed / 65536) & 32767",
+    "reason": "LCG PRNG high-word shift divisor (2^16); unrelated to CONTENTS_PLAYERCLIP / SURF_ALPHASHADOW."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/com_pack.cpp",
+    "pattern": "(packed >> 32)",
+    "reason": "32-bit shift extracting high word of packed 64-bit value; unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/com_pack.cpp",
+    "pattern": "int iv[32];",
+    "reason": "Local integer packing scratch buffer (32); unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/dvar.cpp",
+    "pattern": "char string[32];",
+    "reason": "Formatted scalar dvar value string buffer (32); unrelated to MAX_KEY / MAX_PATCH_SIZE."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/dvar.cpp",
+    "pattern": "char string[64];",
+    "reason": "Formatted vec2 dvar value string buffer (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/dvar.cpp",
+    "pattern": "char string[128];",
+    "reason": "Formatted vec3/vec4 dvar value string buffer (128); unrelated to MAX_PORTALS_ON_LEAF."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/q_shared.cpp",
+    "pattern": "b5 = ( l >> 32 ) & 255;",
+    "reason": "64-bit byte-swap bit shift count (32); published Q3/IW3 Long64Swap idiom, unrelated to CONTENTS_WATER / SURF_NOMARKS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/q_shared.cpp",
+    "pattern": "b7 = ( l >> 48 ) & 255;",
+    "reason": "64-bit byte-swap bit shift count (48); published Q3/IW3 Long64Swap idiom, unrelated to MATERIAL_TOOLFLAG_ALPHA_TEST_GT_0."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/universal/q_shared.cpp",
+    "pattern": "c >= 0x20 && c <= 0x7E",
+    "reason": "Donor-verbatim Q3 q_shared.c printable ASCII range test (0x20..0x7E); unrelated to CONTENTS_WATER / SURF_NOMARKS."
+  },
+  {
+    "rule": "Q15",
+    "file": "src/xanim/xmodel.cpp",
+    "pattern": "nodeQueue[64]",
+    "reason": "XSurface AABB tree traversal queue depth (64); unrelated to MAX_QPATH / MAX_RAD_LIGHT_DEFS / MAX_SEPERATORS."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/lightgrid.cpp",
+    "pattern": "firstRegionHull[255]",
+    "reason": "Light-region table indexed by primary-light index (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/lightgrid.cpp",
+    "pattern": "firstRegionAxis[255]",
+    "reason": "Light-region table indexed by primary-light index (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/lightgrid.cpp",
+    "pattern": "runCount <= 255",
+    "reason": "Unsigned 8-bit RLE run-length clamp (255); unrelated to MAX_MAP_REFLECTION_PROBES."
+  },
+  {
+    "rule": "Q15",
+    "file": "cod2rad/compile.cpp",
+    "pattern": "s_workerSamples[MAX_QUANTUM_THREADS][512][124]",
+    "reason": "Maximum hemisphere radiosity trace count (512, matching TraceHitResult results[512] / sampleCounts[512] indexed by options.radiosityTraceCount); unrelated to LIGHTMAP_SIZE / MAX_EXPANDED_AXIS."
+  },
+  {
+    "rule": "Q5",
+    "file": "cod2map/qbsp.h",
+    "pattern": "MAX_BUILD_SIDES",
+    "reason": "Two proven distinct original constants: unused Q3 map-compiler header cod2map/qbsp.h defines MAX_BUILD_SIDES 300 (Q3 q3map/qbsp.h), whereas CoD4 physics collmap loader src/xanim/xmodel_load_phys_collmap.cpp defines MAX_BUILD_SIDES 32 (confirmed by original error string 'ERROR: MAX_BUILD_SIDES (%i) -- brush too many sides.')."
+  },
+  {
+    "rule": "Q5",
+    "file": "cod2map/vis.h",
+    "pattern": "ON_EPSILON",
+    "reason": "Published Quake III Arena donor layout kept: q3map/vis.h:32 defines ON_EPSILON while common/polylib.h guards its own ON_EPSILON with #ifndef so tool headers may override it."
+  },
+  {
+    "rule": "Q5",
+    "file": "cod2map/vis.h",
+    "pattern": "MAX_POINTS_ON_WINDING",
+    "reason": "Published Quake III Arena donor layout kept: q3map/vis.h:48 and common/polylib.h:29 each define MAX_POINTS_ON_WINDING with matching values."
+  },
+  {
+    "rule": "Q6",
+    "file": "common/brush_edges.cpp",
+    "pattern": "FreeWinding",
+    "reason": "Two distinct C++ function overloads confirmed by link: FreeWinding(adjacencyWinding_t *) in common/brush_edges.cpp vs FreeWinding(winding_t *) in common/polylib.cpp."
+  }
+]

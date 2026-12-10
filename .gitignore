@@ -1,0 +1,6 @@
+build/
+scratch/
+toolchain/
+external/
+__pycache__/
+*.pyc

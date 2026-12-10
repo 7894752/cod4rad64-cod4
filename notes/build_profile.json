@@ -1,0 +1,1555 @@
+{
+  "target": "cod4rad64.exe",
+  "target_sha256": "a63b2c975aa32a1b8beb9f89a0362492a38d6879a52383adda4cc7f6b54e9ac9",
+  "toolchain_host": "amd64",
+  "link_flags": [
+    "/NOLOGO",
+    "/INCREMENTAL:NO",
+    "/MACHINE:AMD64",
+    "/BASE:0x140000000",
+    "/DEBUG",
+    "/OPT:REF",
+    "/OPT:ICF",
+    "/SUBSYSTEM:CONSOLE,5.02",
+    "/STACK:2097152,4096",
+    "/FILEALIGN:512",
+    "/MANIFEST:NO",
+    "/LARGEADDRESSAWARE",
+    "/FIXED",
+    "/PDBALTPATH:C:\\trees\\cod3\\cod3src\\cod2rad\\x64\\Release\\cod2rad.pdb"
+  ],
+  "libraries": [
+    "winmm.lib",
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib"
+  ],
+  "sources": [
+    {
+      "tu": "common/mathlib.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "common/bspfile.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "libs/cmdlib/cmdlib.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "libs/cmdlib/cmdlib_fs.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/cmdline.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/cod2rad.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/compile.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/geometry.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/gfx_imports.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/groundlight.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/harmonics.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/lightgrid.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/lighting.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/lightmap_bleed.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/linearmapping.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/mapio.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/maskedmaterial.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2map/materials.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/modelcollision.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/pointlights.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/poly2d.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/polyfile.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "common/polylib.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/print.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "common/targetplatform.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/threads.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "common/brush_edges.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/qcommon/cm_tracebox.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/xanim/dobj.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/xanim/dobj_skel.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/xanim/dobj_utils.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/gfx_d3d/r_xsurface_load_obj.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/script/scr_memorytree.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/script/scr_stringlist.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/xanim/xmodel.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/xanim/xmodel_load_obj.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/xanim/xmodel_load_phys_collmap.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/xanim/xmodel_utils.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2map/aabbtree.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/assertive.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/com_convexhull.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/com_files.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/com_math.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/com_math_anglevectors.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/com_memory.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/com_pack.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/com_shared.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/dvar.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/q_parse.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/universal/q_shared.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/win32/win_shared.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "libs/zlib/adler32.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/compress.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/crc32.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/deflate.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/infblock.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/infcodes.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/inffast.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/inflate.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/inftrees.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/infutil.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/trees.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/uncompr.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/unzip.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC",
+        "/GS-"
+      ]
+    },
+    {
+      "tu": "libs/zlib/zutil.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/TC"
+      ]
+    },
+    {
+      "tu": "src/gfx_d3d/r_image_wavelet.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/gfx_d3d/r_imagedecode.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/gfx_d3d/r_light_load_obj.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/gfx_d3d/r_model_lod.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/gfx_d3d/r_xsurface.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/physics/ode/src/fastdot.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/physics/ode/src/fastlsolve.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/physics/ode/src/fastltsolve.c",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/physics/ode/src/mass.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/physics/ode/src/matrix.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "src/physics/physpreset_load_obj.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    },
+    {
+      "tu": "cod2rad/md4.cpp",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Ob2",
+        "/GF-",
+        "/Gy-",
+        "/MT",
+        "/GS-",
+        "/Zi",
+        "/DWIN32",
+        "/DNDEBUG",
+        "/D_CONSOLE",
+        "/GL-",
+        "/EHsc",
+        "/TP"
+      ]
+    }
+  ]
+}

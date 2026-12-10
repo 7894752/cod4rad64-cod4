@@ -1,0 +1,273 @@
+{
+  "source_cab": "PCW_CAB_VS_10260",
+  "vc_include": "Vc7/include of Visual C++ 2005",
+  "psdk_include": "Include of Platform SDK for Windows Server 2003 R2 (March 2006)",
+  "psdk_lib_amd64": "Lib/AMD64 of the same Platform SDK",
+  "files": {
+    "bin/amd64/cl.exe": {
+      "size": 129792,
+      "sha256": "ac358de7514db7e6400f03aac7a3f98ec011d3a16d55f06815c7bcf3c3e02128",
+      "machine": "0x8664",
+      "timestamp": "0x45712196",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/c1.dll": {
+      "size": 950784,
+      "sha256": "d0c8c77fd098962e8af4260189ae9bfbdf7e843166a8608814f6e8c37509bec8",
+      "machine": "0x8664",
+      "timestamp": "0x4571202c",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/c1xx.dll": {
+      "size": 3705856,
+      "sha256": "d7f79a011abf636a6f6db4c08ba3ac88f5fe55f3493cda80bad919af872c7bfd",
+      "machine": "0x8664",
+      "timestamp": "0x457120c7",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/c2.dll": {
+      "size": 3596288,
+      "sha256": "16a3c32e89121c7ad6dc0f06211317e95a1412f8d66f9857a53e6f5ab3c43040",
+      "machine": "0x8664",
+      "timestamp": "0x457121dc",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/link.exe": {
+      "size": 958208,
+      "sha256": "c58489778d77fd10a6cb06d978ad4d9a4f923dd8dda47614633284d4100f3ae9",
+      "machine": "0x8664",
+      "timestamp": "0x45712411",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/lib.exe": {
+      "size": 16128,
+      "sha256": "9c2341c81d0d5dae1e8dd3d98b101fda72b9a8e9468284ff0f5b412a3df8eb17",
+      "machine": "0x8664",
+      "timestamp": "0x45712410",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/dumpbin.exe": {
+      "size": 16136,
+      "sha256": "0121616eb4323dd60c0d604fbd70a1b0240fcc06f6be6621fe51692ceefb81ea",
+      "machine": "0x8664",
+      "timestamp": "0x4571240f",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/undname.exe": {
+      "size": 18184,
+      "sha256": "f9911fe4f0f8cecbe65f8a4b59004f7e84e7df6528a68508e7aea3ac37f90456",
+      "machine": "0x8664",
+      "timestamp": "0x45712d22",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/ml64.exe": {
+      "size": 556800,
+      "sha256": "851f65650c3d305690d7541015f66729ff3ffc8598219dec13b18742a5240a2a",
+      "machine": "0x8664",
+      "timestamp": "0x45712005",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/mspdb80.dll": {
+      "size": 226304,
+      "sha256": "cc7ec7c743dbcb66af28f43efda772007d07b47a3fdfb7859249e5e95b65e4e2",
+      "machine": "0x8664",
+      "timestamp": "0x4571240c",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/mspdbcore.dll": {
+      "size": 374272,
+      "sha256": "3760550020c561cdbb3c6f68d663d370750ff18eb5aa1ba58fceec407dc3cd98",
+      "machine": "0x8664",
+      "timestamp": "0x45712409",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/mspdbsrv.exe": {
+      "size": 165640,
+      "sha256": "4c16756b3e1ecc125305081ca36c8329dc770a543c28ca2f4bec4b9d118f0868",
+      "machine": "0x8664",
+      "timestamp": "0x4571240b",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/msobj80.dll": {
+      "size": 83968,
+      "sha256": "fb36457fc539e1e85fc4f439d05767f177cd3f97a550c58edfe660c5629ef572",
+      "machine": "0x8664",
+      "timestamp": "0x4571240d",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/msdis150.dll": {
+      "size": 612352,
+      "sha256": "204b393b066b6c6f48909ec724e2f099ffb621ad7eafbfe4a39ea7248234be21",
+      "machine": "0x8664",
+      "timestamp": "0x42d2a0f5",
+      "file_version": "1.50.50711"
+    },
+    "bin/amd64/msvcr80.dll": {
+      "size": 796672,
+      "sha256": "2219e15b66aba301909128e6775e0b4f8b28b529b3ec087161edae55e2676c65",
+      "machine": "0x8664",
+      "timestamp": "0x45711ee2",
+      "file_version": "8.00.50727.762"
+    },
+    "bin/amd64/msvcp80.dll": {
+      "size": 1061376,
+      "sha256": "d3ed3fef0f3fd9d547d7ef60d5f532d6aab5bd45966abcb24bdf61dec60c813e",
+      "machine": "0x8664",
+      "timestamp": "0x45711f83",
+      "file_version": "8.00.50727.762"
+    },
+    "bin/amd64/1033/clui.dll": {
+      "size": 379904,
+      "sha256": "09199c79ef73c4c73b899f777b0886859854645e6bb4e94d27ccfdf10e833891",
+      "machine": "0x8664",
+      "timestamp": "0x45712198",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/amd64/1033/linkui.dll": {
+      "size": 55296,
+      "sha256": "cfd8c39e36d049207e35e7a9b47b64278c909619ffbe661f1b45e89490a2dcfa",
+      "machine": "0x8664",
+      "timestamp": "0x4571240e",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/cl.exe": {
+      "size": 117504,
+      "sha256": "68a52cdc428cd25e7289d9cf25fe15fb96e0463ab2589529367fceab0ad14e27",
+      "machine": "0x14c",
+      "timestamp": "0x45711917",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/c1.dll": {
+      "size": 589824,
+      "sha256": "730979520478b70dd1895f772317d08d1657bf59dc7489404e79965bda4f7891",
+      "machine": "0x14c",
+      "timestamp": "0x4571178b",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/c1xx.dll": {
+      "size": 2191360,
+      "sha256": "85721e4039ff23c51fcc7b3566aa23f86ab7cbc0b2266b0ba7df76b8fad14428",
+      "machine": "0x14c",
+      "timestamp": "0x45711847",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/c2.dll": {
+      "size": 2199552,
+      "sha256": "54e0373ed21f9794b73281b9646a29da69c9409bd143b0b5e784c416f95ce60c",
+      "machine": "0x14c",
+      "timestamp": "0x45711977",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/link.exe": {
+      "size": 733440,
+      "sha256": "16beda175e8e83f45187c0cd18eed06d0ec26a401d0bbc3544074c57eeebaff5",
+      "machine": "0x14c",
+      "timestamp": "0x45712b7e",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/lib.exe": {
+      "size": 14592,
+      "sha256": "5053e465028f01a5ab36709d702dd6e31233e451a4a71a59ea9efd7a7a304090",
+      "machine": "0x14c",
+      "timestamp": "0x45712b6c",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/dumpbin.exe": {
+      "size": 14600,
+      "sha256": "23a415fd8b8c4e67fa71222a84f5203aeec17f83c6ae7f15dab22ef99dfc05d5",
+      "machine": "0x14c",
+      "timestamp": "0x45712b6b",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/ml64.exe": {
+      "size": 381184,
+      "sha256": "3fdc46edeb50d896ea95b76c7334c750094d6f4542ae651470557ae88f68be14",
+      "machine": "0x14c",
+      "timestamp": "0x457118c8",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/mspdb80.dll": {
+      "size": 173056,
+      "sha256": "92e4d5684040e87abe599db87d79cf1d75e7ab07726c590996b9c32242bc9d0e",
+      "machine": "0x14c",
+      "timestamp": "0x45712b65",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/mspdbcore.dll": {
+      "size": 257024,
+      "sha256": "75df53ed64493816388aff9cf4bbf8c87aa9cbf461df5038770ef632269c558e",
+      "machine": "0x14c",
+      "timestamp": "0x45712b62",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/mspdbsrv.exe": {
+      "size": 113928,
+      "sha256": "a216a6a07adb23894bef5f658a9b12adc14b1f471eac73abb53e8d54cdff1e4f",
+      "machine": "0x14c",
+      "timestamp": "0x45712b64",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/msobj80.dll": {
+      "size": 57856,
+      "sha256": "02747cf37e2c8303d6d7c62bcdd83a458b52b62fa302c11038a6fea44a085edd",
+      "machine": "0x14c",
+      "timestamp": "0x45712b66",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/msdis150.dll": {
+      "size": 438272,
+      "sha256": "546d22ab55fd613691fbd3e352b818c84b5e36e32540186f22952cc05038fefc",
+      "machine": "0x14c",
+      "timestamp": "0x42d2a02a",
+      "file_version": "1.50.50711"
+    },
+    "bin/x86_amd64/msvcr80.dll": {
+      "size": 626688,
+      "sha256": "02bdde38e4c6bd795a092d496b8d6060cdbe71e22ef4d7a204e3050c1be44fa9",
+      "machine": "0x14c",
+      "timestamp": "0x45712238",
+      "file_version": "8.00.50727.762"
+    },
+    "bin/x86_amd64/msvcp80.dll": {
+      "size": 548864,
+      "sha256": "2026f3c4f830dff6883b88e2647272a52a132f25eb42c0d423e36b3f65a94d08",
+      "machine": "0x14c",
+      "timestamp": "0x457122c8",
+      "file_version": "8.00.50727.762"
+    },
+    "bin/x86_amd64/1033/clui.dll": {
+      "size": 389120,
+      "sha256": "8d772b6982058f79c951977e1f763041f430aa37434710ebbb40b1913687d55d",
+      "machine": "0x14c",
+      "timestamp": "0x4571191a",
+      "file_version": "14.00.50727.762 (SP.050727-7600)"
+    },
+    "bin/x86_amd64/1033/linkui.dll": {
+      "size": 55808,
+      "sha256": "6a5b8a15f45413aa58ce5baa39ba76478682a3a8d1bc4c8c29c9bbba0d8c9b75",
+      "machine": "0x14c",
+      "timestamp": "0x45712b69",
+      "file_version": "8.00.50727.762 (SP.050727-7600)"
+    },
+    "lib/amd64/libcmt.lib": {
+      "size": 7871782,
+      "sha256": "af5083fa67997fa918ea7a387533c1b1a1e3a2cf910a76e28d55b613b59540ea"
+    },
+    "lib/amd64/libcmt.pdb": {
+      "size": 143360,
+      "sha256": "f7ea6c0db338727923c3d5d858205c0a2d18f93eb19cc1407defbad8d3d29b1e"
+    },
+    "lib/amd64/libcpmt.lib": {
+      "size": 7221178,
+      "sha256": "06299c9af7c3ffa8b6f98e407ae5702c96412b1e68a989a4cf55ed33f4ebcf6c"
+    },
+    "lib/amd64/libcpmt.pdb": {
+      "size": 258048,
+      "sha256": "a4c670ab226ae28b6fa130e40608506c08db111bebcb86e41c564e05ab3d9404"
+    },
+    "lib/amd64/oldnames.lib": {
+      "size": 88316,
+      "sha256": "c474b79989e60c4cb3ba8d4dd7675a315f231c89a3382d8d4d624df21b0edf88"
+    }
+  }
+}

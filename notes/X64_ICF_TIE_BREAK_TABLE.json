@@ -1,0 +1,212 @@
+{
+  "description": "Order of equal-ranked /OPT:ICF candidates for VC8 SP1 amd64/link.exe (8.00.50727.762) on cod4rad64.exe (77 TUs). ICFComparePcon compares only 6 fields (fCycle, cReloc, cbRawData-cbPad, crc, dataChecksum and the discard flag) and returns 0 for equal candidates, so the survivor of a fold depends on the unstable CRT qsort. Every entry below is checked at link time against all 6 fields before it is moved to the front of its equal run. The single .text entry orders LIBCMT:intrncvt.obj::_ld12tof before _ld12tod (identical size 1713 and checksum 0xad539bbb) so that the dependency check folds the associated .xdata icon 47 into icon 59 as in the original.",
+  "linker": {
+    "host": "amd64",
+    "version": "8.00.50727.762",
+    "sha256": "c58489778d77fd10a6cb06d978ad4d9a4f923dd8dda47614633284d4100f3ae9",
+    "qsort_return_rva": "0x6625c",
+    "icfgrp_base_rva": "0xe15d0"
+  },
+  "text": [
+    {
+      "imod": 302,
+      "icon": 48,
+      "module": "LIBCMT:intrncvt.obj",
+      "symbol": "_ld12tof",
+      "cb": 1713,
+      "group_size": 2,
+      "original_rva": "0xe932c"
+    }
+  ],
+  "xdata": [
+    {
+      "imod": 12,
+      "icon": 170,
+      "module": "lightgrid.obj",
+      "symbol": "??$_Sort@PEAUGridSamplePoint@@_JP6A_NAEBU1@0@Z@std@@YAXPEAUGridSamplePoint@@0_JP6A_NAEBU1@2@Z@Z",
+      "cb": 20,
+      "group_size": 5,
+      "original_rva": "0xdf31c"
+    },
+    {
+      "imod": 132,
+      "icon": 14,
+      "module": "LIBCMT:strerror.obj",
+      "symbol": "strerror",
+      "cb": 12,
+      "group_size": 2,
+      "original_rva": "0xe75a8"
+    },
+    {
+      "imod": 136,
+      "icon": 32,
+      "module": "LIBCMT:new.obj",
+      "symbol": "??2@YAPEAX_K@Z",
+      "cb": 8,
+      "group_size": 8,
+      "original_rva": "0xe7674"
+    },
+    {
+      "imod": 138,
+      "icon": 10,
+      "module": "LIBCMT:fflush.obj",
+      "symbol": "_flush",
+      "cb": 12,
+      "group_size": 2,
+      "original_rva": "0xe76d0"
+    },
+    {
+      "imod": 145,
+      "icon": 23,
+      "module": "LIBCMT:trnsctrl.obj",
+      "symbol": "_GetThrowImageBase",
+      "cb": 8,
+      "group_size": 27,
+      "original_rva": "0xe7858"
+    },
+    {
+      "imod": 145,
+      "icon": 49,
+      "module": "LIBCMT:trnsctrl.obj",
+      "symbol": "__CxxFrameHandler3",
+      "cb": 16,
+      "group_size": 2,
+      "original_rva": "0xe7878"
+    },
+    {
+      "imod": 158,
+      "icon": 14,
+      "module": "LIBCMT:realloc.obj",
+      "symbol": "_recalloc",
+      "cb": 16,
+      "group_size": 3,
+      "original_rva": "0xe7a50"
+    },
+    {
+      "imod": 177,
+      "icon": 25,
+      "module": "LIBCMT:toupper.obj",
+      "symbol": "_toupper_l",
+      "cb": 8,
+      "group_size": 2,
+      "original_rva": "0xe7d2c"
+    },
+    {
+      "imod": 185,
+      "icon": 56,
+      "module": "LIBCMT:cvt.obj",
+      "symbol": "_fassign_l",
+      "cb": 8,
+      "group_size": 4,
+      "original_rva": "0xe7eb0"
+    },
+    {
+      "imod": 192,
+      "icon": 18,
+      "module": "LIBCMT:tidtable.obj",
+      "symbol": "_encode_pointer",
+      "cb": 20,
+      "group_size": 2,
+      "original_rva": "0xe80a8"
+    },
+    {
+      "imod": 192,
+      "icon": 24,
+      "module": "LIBCMT:tidtable.obj",
+      "symbol": "_encoded_null",
+      "cb": 16,
+      "group_size": 2,
+      "original_rva": "0xe80bc"
+    },
+    {
+      "imod": 208,
+      "icon": 24,
+      "module": "LIBCMT:handler.obj",
+      "symbol": "_callnewh",
+      "cb": 8,
+      "group_size": 28,
+      "original_rva": "0xe8394"
+    },
+    {
+      "imod": 219,
+      "icon": 6,
+      "module": "LIBCMT:strcpy_s.obj",
+      "symbol": "strcpy_s",
+      "cb": 8,
+      "group_size": 23,
+      "original_rva": "0xe84fc"
+    },
+    {
+      "imod": 220,
+      "icon": 25,
+      "module": "LIBCMT:crtheap.obj",
+      "symbol": "_recalloc_crt",
+      "cb": 24,
+      "group_size": 3,
+      "original_rva": "0xe8504"
+    },
+    {
+      "imod": 231,
+      "icon": 6,
+      "module": "LIBCMT:commit.obj",
+      "symbol": "_commit",
+      "cb": 8,
+      "group_size": 17,
+      "original_rva": "0xe8714"
+    },
+    {
+      "imod": 232,
+      "icon": 12,
+      "module": "LIBCMT:mlock.obj",
+      "symbol": "_mtdeletelocks",
+      "cb": 24,
+      "group_size": 5,
+      "original_rva": "0xe8744"
+    },
+    {
+      "imod": 244,
+      "icon": 31,
+      "module": "LIBCMT:exp2.obj",
+      "symbol": "_exp2",
+      "cb": 8,
+      "group_size": 2,
+      "original_rva": "0xe8b64"
+    },
+    {
+      "imod": 248,
+      "icon": 10,
+      "module": "LIBCMT:pesect.obj",
+      "symbol": "_IsNonwritableInCurrentImage",
+      "cb": 8,
+      "group_size": 28,
+      "original_rva": "0xe8b90"
+    },
+    {
+      "imod": 256,
+      "icon": 24,
+      "module": "LIBCMT:tzset.obj",
+      "symbol": "_tzset_nolock",
+      "cb": 8,
+      "group_size": 3,
+      "original_rva": "0xe8d2c"
+    },
+    {
+      "imod": 276,
+      "icon": 10,
+      "module": "LIBCMT:inittime.obj",
+      "symbol": "__free_lc_time",
+      "cb": 8,
+      "group_size": 2,
+      "original_rva": "0xe9078"
+    },
+    {
+      "imod": 321,
+      "icon": 150,
+      "module": "LIBCMT:ismbbyte.obj",
+      "symbol": "_ismbblead",
+      "cb": 20,
+      "group_size": 8,
+      "original_rva": "0xe9460"
+    }
+  ]
+}
